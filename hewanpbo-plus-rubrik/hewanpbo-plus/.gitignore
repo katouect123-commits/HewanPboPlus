@@ -1,0 +1,10 @@
+# Database lokal dan cadangannya
+pethotel.db
+pethotel.db-journal
+pethotel.db-shm
+pethotel.db-wal
+cadangan/
+
+# Cache Python
+__pycache__/
+*.py[cod]
